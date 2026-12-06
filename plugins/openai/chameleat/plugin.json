@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chameleat",
+  "version": "0.41.0",
+  "description": "Chameleat: Recipes only from what you own",
+  "author": {
+    "name": "begineri"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Chameleat",
+        "shortDescription": "Recipes only from what you own",
+        "longDescription": "A personal kitchen inventory. Send a photo of groceries or say what you bought or used up, and the assistant keeps a list of your foods, seasonings and cookware. Ask what to cook and it writes single-serving recipes from what you have.",
+        "developerName": "begineri",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ]
+      }
+    }
+  }
+}

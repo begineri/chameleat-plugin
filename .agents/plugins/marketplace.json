@@ -1,0 +1,19 @@
+{
+  "name": "chameleat-plugin",
+  "owner": {
+    "name": "begineri"
+  },
+  "plugins": [
+    {
+      "name": "chameleat",
+      "source": "./plugins/openai/chameleat",
+      "description": "Chameleat: Recipes only from what you own",
+      "version": "0.41.0",
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

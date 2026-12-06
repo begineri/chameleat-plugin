@@ -1,0 +1,14 @@
+{
+  "name": "chameleat-plugin",
+  "owner": {
+    "name": "begineri"
+  },
+  "description": "Chameleat: Recipes only from what you own",
+  "plugins": [
+    {
+      "name": "chameleat",
+      "source": "./plugins/claude/chameleat",
+      "description": "Chameleat: Recipes only from what you own"
+    }
+  ]
+}
