@@ -8,7 +8,7 @@
       "name": "chameleat",
       "source": "./plugins/openai/chameleat",
       "description": "Chameleat: Recipes only from what you own",
-      "version": "0.43.0",
+      "version": "0.45.0",
       "category": "Productivity",
       "policy": {
         "installation": "AVAILABLE",
