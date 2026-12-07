@@ -35,10 +35,11 @@ Everything goes to one place: the Chameleat server at `chameleat.page`, the same
 - Photos you send in a chat: when Chameleat records food from them, the skill asks Claude to upload those photos from Claude's file-creation environment to the same server, using a one-time ticket from the `prepare_photo_upload` tool. This only works if you added the server's domain to Allowed websites (see Set up). Camera metadata such as GPS location is removed before a photo is stored.
 - Sign-in: your account identifier, and your email address from Google when you sign in with Google.
 - For each tool call we log which tool ran, when, and whether it worked. We do not store your conversations.
+- Feedback you ask Claude to send us (to report a problem or suggest something): your words, when, the skill version and which tools ran just before. Kept 90 days; no photos.
 
 The server does not call any AI service. Claude, under your own Claude plan, reads your photos and writes your items and recipes.
 
-Data is kept by Cloudflare: account and kitchen records in a database in Western Europe, photos in Cloudflare's global key-value store. Unused uploads are deleted after 24 hours, unconfirmed items after 7 days, tool logs after 30 days. Your food, recipes and photos stay until you delete them or your account. Details: https://chameleat.page/privacy
+Data is kept by Cloudflare: account and kitchen records in a database in Western Europe, photos in Cloudflare's global key-value store. Unused uploads are deleted after 24 hours, unconfirmed items after 7 days, tool logs after 30 days, feedback after 90 days. Your food, recipes and photos stay until you delete them or your account. Details: https://chameleat.page/privacy
 
 ## Delete your data
 
