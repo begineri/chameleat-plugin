@@ -2,7 +2,7 @@
 
 Recipes only from what you own.
 
-Chameleat keeps a list of the food in your kitchen, and Claude uses it to suggest and save recipes you can actually cook. You photograph what you buy or just say what you bought, Claude saves the items it reads (a tap takes one back), and later you ask what to cook. Recipes are for one person and use only the food, everyday seasonings and cookware you have recorded.
+Chameleat keeps a list of the food in your kitchen, and Claude uses it to suggest and save recipes you can actually cook. You photograph what you buy or just say what you bought, Claude saves the items it reads (a tap takes one back), and later you ask what to cook. Recipes are for one person by default (more when you say how many) and use only the food, everyday seasonings and cookware you have recorded.
 
 The cards are shown in English or in Simplified Chinese, following the language you choose for your kitchen when you sign in (other languages show English for now). Claude answers in your language.
 
@@ -23,7 +23,7 @@ Set it up on claude.ai or the desktop app first. On a phone, Chameleat works in 
 
 - **Log groceries:** send photos of what you bought, with or without text, or just say what you bought. There is nothing to switch on: Claude saves the items straight away and shows a card with one row per item; tap a row within the hour to take it back. Food you only mention in passing, or that is not in your kitchen (a meal out, a friend's shopping), is not recorded.
 - **Used up:** say "the eggs are used up". The item is marked used up and a small card shows it. If that was a mistake, say so and Claude marks it available again.
-- **Cook:** ask "what can I cook tonight?" Claude answers from what you have and says what is missing. Say "save the second one" or "give me a recipe" to save a recipe. You can also paste a recipe; Claude rewrites it for one person with what you have, and says what it changed.
+- **Cook:** ask "what can I cook tonight?" Claude answers from what you have and says what is missing. Say "save the second one" or "give me a recipe" to save a recipe. You can also paste a recipe; Claude rewrites it for the number of people you ask for (one by default) with what you have, and says what it changed.
 - **Cookware and seasonings:** tell Claude which pans and appliances you have, or tick them on the card Claude shows.
 - **What is at home:** ask "what is at home?" for the list of your food, "what recipes did I save?" for your recipes, or "what cookware do I have?" to see and tick your cookware and seasonings. Each answer is a card in the chat.
 

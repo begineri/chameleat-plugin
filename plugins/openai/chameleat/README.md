@@ -4,7 +4,7 @@ Recipes only from what you own.
 
 Chameleat (chameleat) is a personal kitchen inventory for one person. Send a photo of your groceries, or say what you
 bought or used up, and it keeps a list of your foods, seasonings and cookware. Ask what to cook tonight and it writes
-single-serving recipes that use only what you already have, and saves the ones you keep.
+recipes (one serving unless you ask for more) that use only what you already have, and saves the ones you keep.
 
 ## What is in this plugin
 
