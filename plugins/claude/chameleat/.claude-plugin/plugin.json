@@ -1,13 +1,13 @@
 {
   "name": "chameleat",
   "displayName": "Chameleat",
-  "version": "0.45.0",
+  "version": "0.55.0",
   "description": "Chameleat: Recipes only from what you own",
   "author": {
     "name": "begineri"
   },
   "homepage": "https://chameleat.page/",
-  "documentationUrl": "https://chameleat.page/",
+  "documentationUrl": "https://chameleat.page/support",
   "supportUrl": "https://chameleat.page/support",
   "privacyPolicyUrl": "https://chameleat.page/privacy",
   "termsOfServiceUrl": "https://chameleat.page/terms"

@@ -13,7 +13,7 @@ The cards are shown in English or in Simplified Chinese, following the language 
 
 ## Set up
 
-1. Add the plugin, then open its **Connectors** tab, select **Add**, then **Connect**. In Claude Code: `/plugin install chameleat --marketplace begineri/chameleat-plugin`.
+1. Add the plugin, then open its **Connectors** tab, select **Add**, then **Connect**.
 2. Sign in on the Chameleat sign-in page with your Google account.
 3. Optional, to save photos you send in a chat: in Claude's **Settings › Capabilities**, keep **Create and edit files** and **Use the internet while making files** on, and add `chameleat.page` to **Allowed websites**. Without this, items are still saved, but without their photos.
 
