@@ -27,6 +27,10 @@ Set it up on claude.ai or the desktop app first. On a phone, Chameleat works in 
 - **Cookware and seasonings:** tell Claude which pans and appliances you have, or tick them on the card Claude shows.
 - **What is at home:** ask "what is at home?" for the list of your food, "what recipes did I save?" for your recipes, or "what cookware do I have?" to see and tick your cookware and seasonings. Each answer is a card in the chat.
 
+## What the tools can change
+
+What Chameleat's tools can change: they add, change and delete the food items, recipes and photos in your own Chameleat kitchen, and nothing else. delete_items deletes food items and recipes (they can be restored for 30 days); remove_food_photo deletes a photo from a food item; correct_food and split_food change or split a saved food item; mark_foods_used_up and set_cookware change what is marked as at home. send_feedback sends your own words to the Chameleat developer, only when you ask it to. Nothing is published, paid for or shared with anyone else.
+
 ## What data is sent, and where
 
 Everything goes to one place: the Chameleat server at `chameleat.page`, the same server as the connector. The plugin sends nothing to any other service.
