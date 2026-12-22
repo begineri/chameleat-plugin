@@ -1,11 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "chameleat",
-  "version": "0.60.1",
+  "version": "0.63.1",
   "description": "Chameleat: Recipes only from what you own",
   "author": {
-    "name": "begineri"
+    "name": "begineri",
+    "url": "https://chameleat.page/"
   },
+  "homepage": "https://chameleat.page/",
+  "license": "SEE LICENSE IN LICENSE",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -17,7 +20,17 @@
         "capabilities": [
           "Read",
           "Write"
-        ]
+        ],
+        "websiteURL": "https://chameleat.page/",
+        "supportURL": "https://chameleat.page/support",
+        "privacyPolicyURL": "https://chameleat.page/privacy",
+        "termsOfServiceURL": "https://chameleat.page/terms",
+        "defaultPrompt": [
+          "What can I cook tonight from what I have at home?",
+          "I just bought eggs, tomatoes and a bag of rice. Add them to my kitchen.",
+          "The rice is all gone. Mark it as used up."
+        ],
+        "brandColor": "#2F6B4F"
       }
     }
   }

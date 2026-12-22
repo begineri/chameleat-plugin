@@ -8,8 +8,10 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://chameleat.page/authorize",
+            "tokenUrl": "https://chameleat.page/token",
             "client": {
-              "mode": "dcr"
+              "mode": "cimd"
             }
           }
         }
