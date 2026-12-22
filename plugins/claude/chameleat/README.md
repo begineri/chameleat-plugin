@@ -9,7 +9,7 @@ The cards are shown in English or in Simplified Chinese, following the language 
 ## What is in this plugin
 
 - **Skills** that tell Claude when to use Chameleat and in what order: check the kitchen first, save the food you photograph or say you bought and show it on a card, mark food as used up, write and save a recipe.
-- **A connector** (`.mcp.json`) pointing at the Chameleat server, `https://chameleat.page/mcp`. It is the same server as the Chameleat connector in the directory, so you see one set of tools.
+- **A connector** pointing at the Chameleat server, `https://chameleat.page/mcp`. It is the same server as the Chameleat connector in the directory, so you see one set of tools.
 
 ## Set up
 
